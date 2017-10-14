@@ -10,3 +10,5 @@ This wiki is for the proceedings of the day-long Internet of Agreements unconfer
 
 [[What Happened In Session 4 | Session 4]]
 
+It's a wiki, so if you can see a way of making anything better, in a constructive way, please go ahead.
+
