@@ -1,4 +1,4 @@
-Conversations in Session 2
+# Conversations in Session 2
 
 [[Will blockchain reduce inequality?]]
 
